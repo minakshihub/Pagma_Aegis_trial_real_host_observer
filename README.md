@@ -1,8 +1,8 @@
-# Aegis Real-Host Observer — 72-Hour Evaluation SDK
+# Pagma-Aegis Real-Host Observer — 72-Hour Evaluation SDK
 
-Aegis is a bare-metal C++17 telemetry and anomaly-detection firewall engineered for autonomous AI agent swarms.
+Pagma-Aegis is a bare-metal C++17 telemetry and anomaly-detection firewall engineered for autonomous AI agent swarms.
 
-Unlike the synthetic stress-test harness (`Aegis_trial_observer`), this repository provides the **Real-Host Evaluation SDK** (`include/aegis.hpp` and time-locked static libraries) so you can link Aegis directly into **your own live C++17 host application** and evaluate real-time anomaly detection against your actual agent workloads.
+Unlike the synthetic stress-test harness (`Pagma_Aegis_trial_observer`), this repository provides the **Real-Host Evaluation SDK** (`include/aegis.hpp` and time-locked static libraries) so you can link Pagma- Aegis directly into **your own live C++17 host application** and evaluate real-time anomaly detection against your actual agent workloads.
 
 ---
 
@@ -71,7 +71,7 @@ clang++ -std=c++17 -O3 your_host.cpp -I./include lib/libaegis_mac.a -o your_host
 
 ## Forensic Output & Shutdown
 
-When your host process exits cleanly, the `Aegis` destructor (`~Aegis()`) automatically halts ingestion, joins background observer threads, and flushes all buffered telemetry into your working directory:
+When your host process exits cleanly, the `Pagma-Aegis` destructor (`~Pagma-Aegis()`) automatically halts ingestion, joins background observer threads, and flushes all buffered telemetry into your working directory:
 
 * `aegis_session_report.txt` — Human-readable forensic audit log with millisecond timestamps and anomaly bitmasks.
 * `aegis_ledger.bin` — Raw binary telemetry ledger.
